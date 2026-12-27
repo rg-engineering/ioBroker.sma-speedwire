@@ -1,9 +1,11 @@
 {
     "8001": "Falownik solarny",
     "8007": "Falownik akumulatorowy",
+    "9067": "STP 10000TL-10",
     "9098": "STP5000TL-20",
     "INV_CLASS": "Klasa falownika",
     "INV_TYPE": "Typ falownika",
+    "INV_TEMP": "Temperatura falownika",
     "SPOT_ETODAY": "Energia dzisiaj",
     "SPOT_ETOTAL": "Całkowita energia",
     "SPOT_FREQ": "Częstotliwość",

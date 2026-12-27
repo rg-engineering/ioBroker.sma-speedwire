@@ -1,9 +1,11 @@
 {
     "8001": "Solar-Wechselrichter",
     "8007": "Batterie-Wechselrichter",
+    "9067": "STP 10000TL-10",
     "9098": "STP 5000TL-20",
     "INV_CLASS": "Klasse des Wechselrichters",
     "INV_TYPE": "Typ des Wechselrichters",
+    "INV_TEMP": "Temperatur des Wechselrichters",
     "SPOT_ETODAY": "Energie heute",
     "SPOT_ETOTAL": "Gesamtenergie",
     "SPOT_FREQ": "Frequenz",

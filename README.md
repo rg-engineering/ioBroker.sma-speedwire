@@ -23,6 +23,7 @@ This is a adapter for iobroker that can communicate with SMA inverters using the
 
 ### **WORK IN PROGRESS**
 * (René) support more then one SMA device per instance
+* (martinschm) no more warnings for the login response, the inverter temperature and the type STP 10000TL-10; the unit of the inverter temperature is shown correctly
 
 ### 0.8.0
 * (René) overworked to be useable with latest ioBroker versions

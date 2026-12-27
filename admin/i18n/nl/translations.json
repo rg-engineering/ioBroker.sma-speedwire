@@ -1,9 +1,11 @@
 {
     "8001": "Zonne-omvormer",
     "8007": "BatterijOmvormer",
+    "9067": "STP 10000TL-10",
     "9098": "STP5000TL-20",
     "INV_CLASS": "Klasse omvormer",
     "INV_TYPE": "Type omvormer",
+    "INV_TEMP": "Temperatuur van de omvormer",
     "SPOT_ETODAY": "Energie vandaag",
     "SPOT_ETOTAL": "Energie Totaal",
     "SPOT_FREQ": "Frequentie",
