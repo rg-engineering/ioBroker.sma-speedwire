@@ -1,9 +1,11 @@
 {
     "8001": "Solar-Wechselrichter",
     "8007": "Batterie-Wechselrichter",
+    "9067": "STP 10000TL-10",
     "9098": "STP 5000TL-20",
     "INV_CLASS": "Klasse des Wechselrichters",
     "INV_TYPE": "Typ des Wechselrichters",
+    "INV_TEMP": "Temperatur des Wechselrichters",
     "SPOT_ETODAY": "Energie heute",
     "SPOT_ETOTAL": "Gesamtenergie",
     "SPOT_FREQ": "Frequenz",
@@ -34,5 +36,12 @@
     "on save adapter restarts with new config immediately": "Beim Speichern von Einstellungen wird der Adapter sofort neu gestartet.",
     "password for login": "Password für den Benutzer",
     "the port where the device is listening": "Der Port für die Verbindung",
-    "user name for login": "Name des Benutzers"
+    "user name for login": "Name des Benutzers",
+    "Active": "Aktiv",
+    "Name": "Name",
+    "IP address": "IP-Adresse",
+    "Port": "Port",
+    "User": "Benutzer",
+    "Password": "Passwort",
+    "Polling interval": "Abfrageintervall"
 }

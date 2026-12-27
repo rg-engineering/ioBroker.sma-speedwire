@@ -82,7 +82,9 @@
         "connectionType": "local",
         "dataSource": "push",
         "icon": "sma.png",
-        "materialize": true,
+        "adminUI": {
+            "config": "json"
+        },
         "enabled": true,
         "extIcon": "https://raw.githubusercontent.com/AttackStrawbery/ioBroker.sma-speedwire/master/admin/sma.png",
         "keywords": [
@@ -90,12 +92,26 @@
         ],
         "license": "MIT",
         "readme": "https://github.com/AttackStrawbery/ioBroker.sma-speedwire/blob/master/README.md",
-        "loglevel": "info"
+        "loglevel": "info",
+        "dependencies": [
+            {
+                "js-controller": ">=7.2.4"
+            }
+        ],
+        "globalDependencies": [
+            {
+                "admin": ">=8.1.0"
+            }
+        ]
     },
+    "encryptedNative": [
+        "devices.Password"
+    ],
+    "protectedNative": [
+        "devices.Password"
+    ],
     "native": {
-        "ip": "0.0.0.0",
-        "port": 9522,
-        "user": "Benutzer",
-        "password": "0000"
+        "IntervallTimer": 60,
+        "devices": []
     }
 }

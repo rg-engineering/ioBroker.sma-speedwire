@@ -1,9 +1,11 @@
 {
     "8001": "Falownik solarny",
     "8007": "Falownik akumulatorowy",
+    "9067": "STP 10000TL-10",
     "9098": "STP5000TL-20",
     "INV_CLASS": "Klasa falownika",
     "INV_TYPE": "Typ falownika",
+    "INV_TEMP": "Temperatura falownika",
     "SPOT_ETODAY": "Energia dzisiaj",
     "SPOT_ETOTAL": "Całkowita energia",
     "SPOT_FREQ": "Częstotliwość",
@@ -34,5 +36,12 @@
     "on save adapter restarts with new config immediately": "na karcie save natychmiast uruchamia się z nową konfiguracją",
     "password for login": "hasło do logowania",
     "the port where the device is listening": "port, w którym urządzenie nasłuchuje",
-    "user name for login": "nazwa użytkownika do logowania"
+    "user name for login": "nazwa użytkownika do logowania",
+    "Active": "Aktywne",
+    "Name": "Nazwa",
+    "IP address": "Adres IP",
+    "Port": "Port",
+    "User": "Użytkownik",
+    "Password": "Hasło",
+    "Polling interval": "Interwał odpytywania"
 }

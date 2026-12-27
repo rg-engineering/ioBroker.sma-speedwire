@@ -1,9 +1,11 @@
 {
     "8001": "Onduleur Solaire",
     "8007": "BatterieOnduleur",
+    "9067": "STP 10000TL-10",
     "9098": "STP5000TL-20",
     "INV_CLASS": "Classe d'onduleur",
     "INV_TYPE": "Type d'onduleur",
+    "INV_TEMP": "Température de l'onduleur",
     "SPOT_ETODAY": "L'énergie aujourd'hui",
     "SPOT_ETOTAL": "Énergie totale",
     "SPOT_FREQ": "Fréquence",
@@ -34,5 +36,12 @@
     "on save adapter restarts with new config immediately": "sur la sauvegarde de l'adaptateur redémarre immédiatement avec la nouvelle configuration",
     "password for login": "mot de passe pour la connexion",
     "the port where the device is listening": "le port sur lequel le périphérique écoute",
-    "user name for login": "nom d'utilisateur pour la connexion"
+    "user name for login": "nom d'utilisateur pour la connexion",
+    "Active": "Actif",
+    "Name": "Nom",
+    "IP address": "Adresse IP",
+    "Port": "Port",
+    "User": "Utilisateur",
+    "Password": "Mot de passe",
+    "Polling interval": "Intervalle d'interrogation"
 }

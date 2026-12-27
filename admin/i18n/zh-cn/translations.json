@@ -1,9 +1,11 @@
 {
     "8001": "太阳能逆变器",
     "8007": "电池逆变器",
+    "9067": "STP 10000TL-10",
     "9098": "STP 5000TL-20",
     "INV_CLASS": "逆变器类别",
     "INV_TYPE": "逆变器类型",
+    "INV_TEMP": "逆变器温度",
     "SPOT_ETODAY": "今日能源",
     "SPOT_ETOTAL": "总能量",
     "SPOT_FREQ": "频率",
@@ -34,5 +36,12 @@
     "on save adapter restarts with new config immediately": "保存适配器后立即使用新配置重新启动",
     "password for login": "登录密码",
     "the port where the device is listening": "设备正在侦听的端口",
-    "user name for login": "登录用户名"
+    "user name for login": "登录用户名",
+    "Active": "启用",
+    "Name": "名称",
+    "IP address": "IP 地址",
+    "Port": "端口",
+    "User": "用户",
+    "Password": "密码",
+    "Polling interval": "轮询间隔"
 }

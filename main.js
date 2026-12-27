@@ -33,6 +33,7 @@
 
 const utils = require("@iobroker/adapter-core");
 const Device = require("./lib/speedwire/device").Device;
+const migrateConfig = require("./lib/migrateConfig");
 
 class sma_speedwire extends utils.Adapter {
 
@@ -107,10 +108,15 @@ class sma_speedwire extends utils.Adapter {
 	// start here!
 	async onReady() {
 
-		if (this.config.devices != null) {
+		if (await migrateConfig(this)) {
+			// the new configuration is stored, js-controller restarts the instance
+			return;
+		}
+
+		if (this.config.devices != null && this.config.devices.length > 0) {
 			for (let i = 0; i < this.config.devices.length; i++) {
 
-				this.log.debug("creating device " + JSON.stringify(this.config.devices[i]));
+				this.log.debug("creating device " + this.config.devices[i].Name);
 
 				if (this.config.devices[i].Active) {
 					const d = new Device(this.config.devices[i], this);
@@ -135,7 +141,7 @@ class sma_speedwire extends utils.Adapter {
 			this.readTimerId = setInterval(this.main.bind(this), IntervallTimer * 1000);
 		}
 		else {
-			this.log.error("no device configured, please check settings " + JSON.stringify(this.config));
+			this.log.error("no device configured, please check settings");
 		}
 	}
 

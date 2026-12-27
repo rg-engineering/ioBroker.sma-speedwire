@@ -1,9 +1,11 @@
 {
     "8001": "SolarInverter",
     "8007": "BatteriaInverter",
+    "9067": "STP 10000TL-10",
     "9098": "STP5000TL-20",
     "INV_CLASS": "Classe dell'inverter",
     "INV_TYPE": "Tipo di inverter",
+    "INV_TEMP": "Temperatura dell'inverter",
     "SPOT_ETODAY": "Energia oggi",
     "SPOT_ETOTAL": "Totale energetico",
     "SPOT_FREQ": "Frequenza",
@@ -34,5 +36,12 @@
     "on save adapter restarts with new config immediately": "su save adapter si riavvia immediatamente con la nuova configurazione",
     "password for login": "password per il login",
     "the port where the device is listening": "la porta in cui il dispositivo è in ascolto",
-    "user name for login": "nome utente per il login"
+    "user name for login": "nome utente per il login",
+    "Active": "Attivo",
+    "Name": "Nome",
+    "IP address": "Indirizzo IP",
+    "Port": "Porta",
+    "User": "Utente",
+    "Password": "Password",
+    "Polling interval": "Intervallo di interrogazione"
 }
