@@ -1,9 +1,11 @@
 {
     "8001": "Onduleur Solaire",
     "8007": "BatterieOnduleur",
+    "9067": "STP 10000TL-10",
     "9098": "STP5000TL-20",
     "INV_CLASS": "Classe d'onduleur",
     "INV_TYPE": "Type d'onduleur",
+    "INV_TEMP": "Température de l'onduleur",
     "SPOT_ETODAY": "L'énergie aujourd'hui",
     "SPOT_ETOTAL": "Énergie totale",
     "SPOT_FREQ": "Fréquence",

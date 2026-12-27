@@ -1,9 +1,11 @@
 {
     "8001": "SolarInverter",
     "8007": "BatteryInverter",
+    "9067": "STP 10000TL-10",
     "9098": "STP 5000TL-20",
     "INV_CLASS": "Class of inverter",
     "INV_TYPE": "Type of inverter",
+    "INV_TEMP": "Inverter temperature",
     "SPOT_ETODAY": "Energy Today",
     "SPOT_ETOTAL": "Energy Total",
     "SPOT_FREQ": "Frequency",
