@@ -36,5 +36,12 @@
     "on save adapter restarts with new config immediately": "on save adapter reinicia com nova configuração imediatamente",
     "password for login": "senha para login",
     "the port where the device is listening": "a porta em que o dispositivo está escutando",
-    "user name for login": "nome de usuário para login"
+    "user name for login": "nome de usuário para login",
+    "Active": "Ativo",
+    "Name": "Nome",
+    "IP address": "Endereço IP",
+    "Port": "Porta",
+    "User": "Usuário",
+    "Password": "Senha",
+    "Polling interval": "Intervalo de consulta"
 }

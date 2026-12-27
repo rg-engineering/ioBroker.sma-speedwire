@@ -36,5 +36,12 @@
     "on save adapter restarts with new config immediately": "на перезаписываемом адаптере перезагружается с новой конфигурацией немедленно",
     "password for login": "пароль для входа",
     "the port where the device is listening": "порт, на котором устройство прослушивает",
-    "user name for login": "имя пользователя для входа"
+    "user name for login": "имя пользователя для входа",
+    "Active": "Активно",
+    "Name": "Имя",
+    "IP address": "IP-адрес",
+    "Port": "Порт",
+    "User": "Пользователь",
+    "Password": "Пароль",
+    "Polling interval": "Интервал опроса"
 }

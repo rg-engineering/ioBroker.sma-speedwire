@@ -1,0 +1,73 @@
+{
+    "i18n": true,
+    "type": "panel",
+    "items": {
+        "IntervallTimer": {
+            "type": "number",
+            "label": "Polling interval",
+            "min": 10,
+            "unit": "s",
+            "default": 60,
+            "xs": 12,
+            "sm": 6,
+            "md": 4,
+            "lg": 3,
+            "xl": 3
+        },
+        "devices": {
+            "type": "table",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 12,
+            "lg": 12,
+            "xl": 12,
+            "items": [
+                {
+                    "type": "checkbox",
+                    "attr": "Active",
+                    "title": "Active",
+                    "width": "10%",
+                    "default": true
+                },
+                {
+                    "type": "text",
+                    "attr": "Name",
+                    "title": "Name",
+                    "width": "20%",
+                    "default": ""
+                },
+                {
+                    "type": "text",
+                    "attr": "IP",
+                    "title": "IP address",
+                    "width": "20%",
+                    "default": ""
+                },
+                {
+                    "type": "number",
+                    "attr": "Port",
+                    "title": "Port",
+                    "width": "10%",
+                    "min": 1,
+                    "max": 65535,
+                    "default": 9522
+                },
+                {
+                    "type": "text",
+                    "attr": "User",
+                    "title": "User",
+                    "width": "15%",
+                    "default": "Benutzer"
+                },
+                {
+                    "type": "password",
+                    "attr": "Password",
+                    "title": "Password",
+                    "width": "25%",
+                    "default": ""
+                }
+            ]
+        }
+    }
+}

@@ -36,5 +36,12 @@
     "on save adapter restarts with new config immediately": "on save adapter restarts with new config immediately",
     "password for login": "password for login",
     "the port where the device is listening": "the port where the device is listening",
-    "user name for login": "user name for login"
+    "user name for login": "user name for login",
+    "Active": "Active",
+    "Name": "Name",
+    "IP address": "IP address",
+    "Port": "Port",
+    "User": "User",
+    "Password": "Password",
+    "Polling interval": "Polling interval"
 }
